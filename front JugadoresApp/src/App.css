@@ -1,0 +1,309 @@
+/* --- Paleta de Colores Moderna --- */
+:root {
+  --background-dark: #1a1d21; /* Fondo principal oscuro */
+  --content-bg: #24282f;      /* Fondo de las secciones y modales */
+  --border-color: #3a414b;     /* Bordes sutiles y separadores */
+  --text-primary: #e1e1e1;     /* Color de texto principal */
+  --text-secondary: #a0a0a0;   /* Texto más tenue o de apoyo */
+  --accent-primary: #00b8d4;   /* Color de acento principal (cian) */
+  --accent-secondary: #454c59; /* Botones secundarios */
+  --color-danger: #e53935;     /* Rojo para acciones de eliminar */
+}
+
+/* --- Estilos Base --- */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  background-color: var(--background-dark);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* --- Añadido para centrar --- */
+  display: flex;
+  justify-content: center; /* Centra horizontalmente */
+  align-items: center;    /* Centra verticalmente */
+  min-height: 100vh;      /* Asegura que el body ocupe toda la altura de la pantalla */
+  padding: 20px 0;        /* Añade un poco de espacio si el contenido es muy alto */
+  box-sizing: border-box;  /* Asegura que el padding no afecte el tamaño total */
+}
+
+.App {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* --- Cabecera --- */
+.header-bar {
+  background-color: var(--accent-primary);
+  color: #000;
+  padding: 15px 25px;
+  text-align: center;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.header-bar h1 {
+  font-weight: 600;
+}
+
+/* --- Secciones y Contenido --- */
+section {
+  background-color: var(--content-bg);
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  margin-bottom: 20px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 15px;
+}
+
+h2 {
+  margin: 0;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background-image: linear-gradient(to right, transparent, var(--border-color), transparent);
+  margin: 40px 0;
+}
+
+/* --- Listas y Items --- */
+.item-list {
+  list-style: none;
+  padding: 0;
+}
+
+.item-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 10px;
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color 0.2s ease;
+}
+
+.item-list li:hover {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.item-list li:last-child {
+  border-bottom: none;
+}
+
+.item-actions button {
+  margin-left: 10px;
+}
+
+.agente-libre {
+  font-style: italic;
+  color: var(--text-secondary);
+}
+
+/* --- Botones --- */
+.btn {
+  border: none;
+  padding: 9px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  filter: brightness(90%);
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background-color: var(--accent-primary);
+  color: #000;
+}
+
+.btn-secondary {
+  background-color: var(--accent-secondary);
+  color: var(--text-primary);
+}
+
+.btn-danger {
+  background-color: var(--color-danger);
+  color: white;
+}
+
+/* Estilo para el botón de volver */
+.btn-back {
+    background: none;
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    padding: 8px 12px;
+    font-size: 14px;
+    margin-right: 15px;
+}
+
+.btn-back:hover {
+    background-color: var(--accent-secondary);
+    color: var(--text-primary);
+}
+
+.section-header-title {
+    display: flex;
+    align-items: center;
+}
+
+/* --- Estilos para la Página Principal (Home) --- */
+.home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+.home-title {
+    margin-bottom: 40px;
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.home-buttons {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+.home-button-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 250px; 
+    height: 250px; 
+    background-color: var(--content-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.home-button-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    background-color: var(--accent-secondary);
+}
+
+.home-button-icon {
+    font-size: 80px; 
+    margin-bottom: 10px;
+    line-height: 1; 
+}
+
+.home-button-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* --- Formularios, Filtros y Buscadores --- */
+.jugador-filters-container,
+.equipo-filters-container {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.search-input,
+.equipo-filters-container select,
+.jugador-filters-container select,
+.form-group input,
+.form-group select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background-color: var(--background-dark);
+  color: var(--text-primary);
+  font-size: 15px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  flex: 1; 
+  width: auto; 
+}
+
+.search-input:focus,
+.equipo-filters-container select:focus,
+.jugador-filters-container select:focus,
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px rgba(0, 184, 212, 0.3);
+}
+
+/* --- Estilos del Modal --- */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: var(--content-bg);
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.modal-content h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 15px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}

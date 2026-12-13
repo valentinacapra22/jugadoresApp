@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\valen\\Desktop\\JugadoresApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|c:\\users\\valen\\desktop\\jugadoresapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|c:\\users\\valen\\desktop\\jugadoresapp\\models\\jugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|solutionrelative:models\\jugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|c:\\users\\valen\\desktop\\jugadoresapp\\models\\equipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|solutionrelative:models\\equipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|c:\\users\\valen\\desktop\\jugadoresapp\\controllers\\equipocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|solutionrelative:controllers\\equipocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|c:\\users\\valen\\desktop\\jugadoresapp\\controllers\\jugadorccntroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|solutionrelative:controllers\\jugadorccntroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|c:\\users\\valen\\desktop\\jugadoresapp\\dto\\jugadordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|solutionrelative:dto\\jugadordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|c:\\users\\valen\\desktop\\jugadoresapp\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|c:\\users\\valen\\desktop\\jugadoresapp\\dto\\equipodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|solutionrelative:dto\\equipodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|c:\\users\\valen\\desktop\\jugadoresapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|c:\\users\\valen\\desktop\\jugadoresapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|c:\\users\\valen\\desktop\\jugadoresapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4A833B3B-8D2C-4F89-9A1B-5CC0414B9EB5}|JugadoresApp.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JugadorCcntroller.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\Desktop\\JugadoresApp\\Controllers\\JugadorCcntroller.cs",
+              "RelativeDocumentMoniker": "Controllers\\JugadorCcntroller.cs",
+              "ToolTip": "C:\\Users\\valen\\Desktop\\JugadoresApp\\Controllers\\JugadorCcntroller.cs",
+              "RelativeToolTip": "Controllers\\JugadorCcntroller.cs",
+              "ViewState": "AQIAAEMAAAAAAAAAAAAqwFgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T02:19:35.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EquipoController.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\Desktop\\JugadoresApp\\Controllers\\EquipoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EquipoController.cs",
+              "ToolTip": "C:\\Users\\valen\\Desktop\\JugadoresApp\\Controllers\\EquipoController.cs",
+              "RelativeToolTip": "Controllers\\EquipoController.cs",
+              "ViewState": "AQIAAEMAAAAAAAAAAAAuwFgAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T02:36:54.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\Desktop\\JugadoresApp\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\valen\\Desktop\\JugadoresApp\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T22:44:14.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Equipo.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\Desktop\\JugadoresApp\\Models\\Equipo.cs",
+              "RelativeDocumentMoniker": "Models\\Equipo.cs",
+              "ToolTip": "C:\\Users\\valen\\Desktop\\JugadoresApp\\Models\\Equipo.cs",
+              "RelativeToolTip": "Models\\Equipo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T02:16:29.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\Desktop\\JugadoresApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\valen\\Desktop\\JugadoresApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAADwv0EAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T22:41:35.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JugadorDTO.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\Desktop\\JugadoresApp\\DTO\\JugadorDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\JugadorDTO.cs",
+              "ToolTip": "C:\\Users\\valen\\Desktop\\JugadoresApp\\DTO\\JugadorDTO.cs",
+              "RelativeToolTip": "DTO\\JugadorDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T02:45:12.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Jugador.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\Desktop\\JugadoresApp\\Models\\Jugador.cs",
+              "RelativeDocumentMoniker": "Models\\Jugador.cs",
+              "ToolTip": "C:\\Users\\valen\\Desktop\\JugadoresApp\\Models\\Jugador.cs",
+              "RelativeToolTip": "Models\\Jugador.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAmwBoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T02:17:01.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\Desktop\\JugadoresApp\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\valen\\Desktop\\JugadoresApp\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T22:53:32.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\valen\\Desktop\\JugadoresApp\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\valen\\Desktop\\JugadoresApp\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-10T22:41:43.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EquipoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\Desktop\\JugadoresApp\\DTO\\EquipoDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\EquipoDTO.cs",
+              "ToolTip": "C:\\Users\\valen\\Desktop\\JugadoresApp\\DTO\\EquipoDTO.cs",
+              "RelativeToolTip": "DTO\\EquipoDTO.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAgAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T02:40:59.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\valen\\Desktop\\JugadoresApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\valen\\Desktop\\JugadoresApp\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-11T02:03:21.206Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
